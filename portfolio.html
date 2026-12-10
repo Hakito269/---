@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Портфолио — Имя Фамилия, фотограф</title>
+  <meta name="description" content="Портфолио фотографа: студийные портреты, ночные съёмки, парные кадры.">
+  <meta property="og:title" content="Портфолио — Имя Фамилия">
+  <meta property="og:description" content="Три серии: студия, ночь, вдвоём.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/night-lights.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Рустам Горотов</a>
+      <nav class="nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="portfolio.html" aria-current="page">Портфолио</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap page-title">
+      <h1>Портфолио</h1>
+      <p class="lead">Три серии. Нажмите на фото, чтобы открыть его крупно.</p>
+    </div>
+
+    <section class="series wrap" id="studio" aria-labelledby="studio-title">
+      <div class="series__head">
+        <h2 id="studio-title">Студия</h2>
+        <p>Мягкий свет, чистый фон, внимание к деталям</p>
+      </div>
+      <div class="gallery gallery--duo">
+        <figure class="gallery__item">
+          <button class="gallery__open" type="button" command="show-modal" commandfor="v-satin" aria-label="Открыть фото: портрет в голубом платье">
+            <img src="img/studio-satin.jpg" width="1060" height="1600" loading="lazy" alt="Студийный портрет девушки в голубом атласном платье на сером фоне">
+          </button>
+        </figure>
+        <figure class="gallery__item">
+          <button class="gallery__open" type="button" command="show-modal" commandfor="v-office" aria-label="Открыть фото: девушка за офисным столом">
+            <img src="img/studio-office.jpg" width="1060" height="1600" loading="lazy" alt="Девушка в белой рубашке за столом с телефоном и старым монитором на фоне белой рельефной стены">
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="series wrap" id="night" aria-labelledby="night-title">
+      <div class="series__head">
+        <h2 id="night-title">Ночь</h2>
+        <p>Городские огни, гирлянды и длинная выдержка</p>
+      </div>
+      <div class="gallery">
+        <figure class="gallery__item">
+          <button class="gallery__open" type="button" command="show-modal" commandfor="v-lights" aria-label="Открыть фото: девушка под гирляндой">
+            <img src="img/night-lights.jpg" width="1600" height="1060" loading="lazy" alt="Девушка с косами в деревянном кресле ночью под гирляндой с флажками">
+          </button>
+        </figure>
+        <figure class="gallery__item">
+          <button class="gallery__open" type="button" command="show-modal" commandfor="v-city" aria-label="Открыть фото: ночной город и свет фар">
+            <img src="img/night-city.jpg" width="1600" height="1060" loading="lazy" alt="Парень в джинсовой куртке сидит у дороги, на фоне жилой дом и световые полосы от машин">
+          </button>
+        </figure>
+        <figure class="gallery__item">
+          <button class="gallery__open" type="button" command="show-modal" commandfor="v-cape" aria-label="Открыть фото: портрет в коричневой накидке">
+            <img src="img/cape-portrait.jpg" width="1581" height="1600" loading="lazy" alt="Девушка с волнистыми волосами в коричневой накидке с поясом на ночной улице">
+          </button>
+        </figure>
+        <figure class="gallery__item">
+          <button class="gallery__open" type="button" command="show-modal" commandfor="v-motion" aria-label="Открыть фото: девушка в движении">
+            <img src="img/cape-motion.jpg" width="1280" height="1600" loading="lazy" alt="Девушка оборачивается на ночной улице, накидка развевается">
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <section class="series wrap" id="pairs" aria-labelledby="pairs-title">
+      <div class="series__head">
+        <h2 id="pairs-title">Вдвоём</h2>
+        <p>Парные кадры: смех, близость, отражения</p>
+      </div>
+      <div class="gallery gallery--duo">
+        <figure class="gallery__item">
+          <button class="gallery__open" type="button" command="show-modal" commandfor="v-mirror" aria-label="Открыть фото: пара в зеркале">
+            <img src="img/mirror-pair.jpg" width="1200" height="1600" loading="lazy" alt="Смеющиеся парень и девушка отражаются в зеркале волнистой формы">
+          </button>
+        </figure>
+        <figure class="gallery__item">
+          <button class="gallery__open" type="button" command="show-modal" commandfor="v-eyes" aria-label="Открыть фото: чёрно-белый крупный план глаз">
+            <img src="img/eyes-bw.jpg" width="1600" height="900" loading="lazy" alt="Чёрно-белый крупный план: глаза двух людей рядом">
+          </button>
+        </figure>
+    <figure class="gallery__item">
+      <button class="gallery__open" type="button" command="show-modal" commandfor="v-satir" aria-label="Открыть фото: студия с цветочком">
+        <img src="img/Love_Story.jpg" width="1600" height="900" loading="lazy" alt="Студия цветочек">
+      </button>
+    </figure>
+  </div>
+</section>
+    
+
+    <section class="section" aria-labelledby="cta-title">
+      <div class="wrap">
+        <h2 id="cta-title">Понравился стиль?</h2>
+        <p class="lead">Расскажите, какую съёмку вы хотите, — подберём формат и время.</p>
+        <a class="btn" href="contacts.html#booking">Записаться на съёмку</a>
+      </div>
+    </section>
+  </main>
+
+  
+  <dialog class="viewer" id="v-satin" aria-label="Студийный портрет в голубом платье">
+    <figure><img src="img/studio-satin.jpg" width="1060" height="1600" alt="Студийный портрет девушки в голубом атласном платье"><figcaption>Студия. Портрет в голубом платье</figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-satin">Закрыть</button>
+  </dialog>
+  <dialog class="viewer" id="v-office" aria-label="Девушка за офисным столом">
+    <figure><img src="img/studio-office.jpg" width="1060" height="1600" alt="Девушка в белой рубашке за столом с телефоном"><figcaption>Студия. Офис в светлых тонах</figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-office">Закрыть</button>
+  </dialog>
+  <dialog class="viewer" id="v-lights" aria-label="Девушка под гирляндой">
+    <figure><img src="img/night-lights.jpg" width="1600" height="1060" alt="Девушка с косами в кресле под гирляндой"><figcaption>Ночь. Свет гирлянд</figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-lights">Закрыть</button>
+  </dialog>
+  <dialog class="viewer" id="v-city" aria-label="Ночной город и свет фар">
+    <figure><img src="img/night-city.jpg" width="1600" height="1060" alt="Парень у дороги, на фоне жилой дом и световые полосы"><figcaption>Ночь. Длинная выдержка</figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-city">Закрыть</button>
+  </dialog>
+  <dialog class="viewer" id="v-cape" aria-label="Портрет в студии">
+    <figure><img src="img/cape-portrait.jpg" width="1581" height="1600" alt="Девушка в белом в студии"><figcaption>Портрет в студии</figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-cape">Закрыть</button>
+  </dialog>
+  <dialog class="viewer" id="v-motion" aria-label="Девушка в движении">
+    <figure><img src="img/cape-motion.jpg" width="1280" height="1600" alt="Девушка оборачивается, накидка развевается"><figcaption>Ночь. Движение</figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-motion">Закрыть</button>
+  </dialog>
+  <dialog class="viewer" id="v-mirror" aria-label="Пара в зеркале">
+    <figure><img src="img/mirror-pair.jpg" width="1200" height="1600" alt="Смеющиеся парень и девушка в зеркале"><figcaption>Вдвоём. Отражение</figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-mirror">Закрыть</button>
+  </dialog>
+  <dialog class="viewer" id="v-eyes" aria-label="Чёрно-белый крупный план глаз">
+    <figure><img src="img/eyes-bw.jpg" width="1600" height="900" alt="Чёрно-белый крупный план глаз двух людей"><figcaption>Вдвоём. Взгляд</figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-eyes">Закрыть</button>
+  </dialog>
+   
+  <dialog class="viewer" id="v-satir" aria-label="Студийный портрет в голубом платье">
+    <figure><img src="img/Love_Story.jpg" width="1600" height="900" alt="Студийный портрет"><figcaption>Студия. </figcaption></figure>
+    <button class="btn" type="button" command="close" commandfor="v-satir">Закрыть</button>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p>© <time datetime="2026">2026</time> Рустам Горотов, фотограф</p>
+        <p>Фото на сайте — авторские.</p>
+      </div>
+      <address>
+        <p><a href="mailto:hello@example.com">rustamgorotov500@gmail.com</a></p>
+        <p><a href="tel:+79001660416">+7 (900) 166-04-16</a></p>
+      </address>
+    </div>
+  </footer>
+</body>
+</html>

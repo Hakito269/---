@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты и запись на съёмку — Рустам Горотов, фотограф</title>
+  <meta name="description" content="Как связаться с фотографом и записаться на съёмку: почта, телефон, форма заявки.">
+  <meta property="og:title" content="Контакты — Имя Фамилия">
+  <meta property="og:description" content="Оставьте заявку на съёмку, и я отвечу в течение дня.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/cape-portrait.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Рустам Горотов</a>
+      <nav class="nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="portfolio.html">Портфолио</a></li>
+          <li><a href="services.html">Услуги</a></li>
+          <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap page-title">
+      <h1>Контакты</h1>
+      <p class="lead">Напишите или позвоните. Отвечаю в течение дня.</p>
+    </div>
+
+    <div class="wrap section contacts">
+      <section aria-labelledby="info-title">
+        <h2 id="info-title">Связаться</h2>
+        <address>
+          <dl>
+            <dt>Почта</dt>
+            <dd><a href="rustamgorotov@gmail.com">rustamgorotov500@gmail.com</a></dd>
+            <dt>Телефон</dt>
+            <dd><a href="tel:+79001660416">+7 (900) 166 04 16</a></dd>
+            <dt>Telegram</dt>
+            <dd><a href="https://t.me/M0nikatired" target="_blank" rel="noopener">@M0nikatired</a></dd>
+            <dt>Город</dt>
+            <dd>Ваш город, студия и локации по договорённости</dd>
+          </dl>
+        </address>
+        <p>Принимаю заявки ежедневно с <time datetime="10:00">10:00</time> до <time datetime="20:00">20:00</time>.</p>
+        <p>Посмотреть примеры работ: <a href="portfolio.html">портфолио</a>. Цены: <a href="services.html">услуги</a>.</p>
+      </section>
+
+      <section id="booking" aria-labelledby="booking-title">
+        <h2 id="booking-title">Записаться на съёмку</h2>
+        <form action="mailto:hello@example.com" method="post" enctype="text/plain">
+          <div class="two">
+            <div class="field">
+              <label for="name">Ваше имя</label>
+              <input type="text" id="name" name="name" autocomplete="name" required minlength="2">
+            </div>
+            <div class="field">
+              <label for="email">Почта</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="phone">Телефон (необязательно)</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00">
+            </div>
+            <div class="field">
+              <label for="date">Желаемая дата</label>
+              <input type="date" id="date" name="date">
+            </div>
+          </div>
+          <div class="field">
+            <label for="type">Формат съёмки</label>
+            <select id="type" name="type" required>
+              <option value="">Выберите формат</option>
+              <option value="portrait">Портрет</option>
+              <option value="pair">Вдвоём</option>
+              <option value="night">Ночная съёмка</option>
+              <option value="other">Другое</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Расскажите о съёмке</label>
+            <textarea id="message" name="message" required minlength="10" placeholder="Настроение, место, идеи, количество человек"></textarea>
+          </div>
+          <div class="field field--row">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">Согласен(на) на обработку моих данных для связи по заявке</label>
+          </div>
+          <div><button class="btn" type="submit">Отправить заявку</button></div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p>© <time datetime="2026">2026</time> Рустам Горотов, фотограф</p>
+        <p>Фото на сайте — авторские.</p>
+      </div>
+      <address>
+        <p><a href="mailto:rustamgorotov@gmail.com">rustamgorotov500@gmail.com</a></p>
+        <p><a href="tel:+79001660416">+7 (900) 166-04-16</a></p>
+      </address>
+    </div>
+  </footer>
+</body>
+</html>
